@@ -17,3 +17,8 @@ C'est pas simple, tout ça! Reprenons en détails...
 
 HTML signifie "HyperText Markup Language". C'est un langage qui sert à **structurer** le contenu des pages web pour que les navigateurs puissent les interprêter et les présenter aux lecteurs.
 
+### CSS ?
+
+### Un serveur ?
+
+### Un navigateur ?
