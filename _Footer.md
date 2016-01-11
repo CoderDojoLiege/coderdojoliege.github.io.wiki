@@ -1,0 +1,1 @@
+![Logo](http://coderdojo-liege.be/wp-content/uploads/2016/01/logo2.png)
