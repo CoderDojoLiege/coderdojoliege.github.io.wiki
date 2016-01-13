@@ -1,5 +1,5 @@
-# Quelques notions indispensables...
-## Internet, c'est quoi?
+# 1. Quelques notions indispensables...
+## 1.1. Internet, c'est quoi?
 
 Internet, c'est tout simplement un **réseau informatique géant** (à l'échelle de la planète, en fait) auquel tout le monde peut accéder à l'aide de son ordinateur (ou de sa tablette, de son smartphone, etc...). 
 
@@ -7,7 +7,7 @@ Internet, c'est tout simplement un **réseau informatique géant** (à l'échell
 
 Vers les années 1970, plusieurs autres réseaux viennent s'ajouter au réseau militaire pour en former un plus gros. Et ainsi de suite, jusqu'à ce que presque tous les réseaux d'ordinateurs de la planète soient connectés entre eux! C'est pour cette raison que ARPANET a évolué en INTERNET (pour "inter-networks", donc "inter-réseaux" en anglais) vers les années 1990.
 
-## Un site web, c'est quoi?
+## 1.2. Un site web, c'est quoi?
 
 Un site web, c'est un ensemble d'une ou de plusieurs pages `HTML`, mises en forme ou non à l'aide de `CSS`, présentant des informations et/ou des ressources accessibles à une adresse web bien précise. Les sites web sont hébergés sur des `serveurs` et sont consultables via des `navigateurs` web.
 
@@ -45,12 +45,12 @@ Un navigateur est un **logiciel** que vous pouvez installer sur votre ordinateur
 
 Par exemple, vous connaissez sûrement _Mozilla Firefox_, _Google Chrome_, _Internet Explorer_ ou encore _Safari_!
 
-## Préparation de nos fichiers
+# 2. Préparation de nos fichiers
 
 Dans le cadre des **sessions** CoderDojo Liège, nous travaillons sur des Chromebooks. Ces ordinateurs ne permettent pas de télécharger un éditeur ni d'enregistrer des fichiers sur le disque dur. C'est pourquoi nous travaillons avec:
 
-* Une extension Chrome comme éditeur HTML/CSS ;
-* Le navigateur Chrome pour afficher le résultat ;
+* une extension Google Chrome comme éditeur HTML/CSS ;
+* le navigateur Google Chrome pour afficher le résultat ;
 * Google Drive pour enregistrer les fichiers.
 
 **À la maison**, vous pouvez:
@@ -58,3 +58,10 @@ Dans le cadre des **sessions** CoderDojo Liège, nous travaillons sur des Chrome
 * télécharger [Sublime Text](http://www.sublimetext.com/) pour écrire votre code ;
 * utiliser votre navigateur préféré pour visualiser votre site ;
 * enregistrer vos fichiers sur le disque dur de votre ordinateur.
+
+Vous pouvez maintenant passer à l'action!
+
+Premièrement, créez un nouveau dossier, à votre nom par exemple, qui servira à ranger tous vos fichiers HTML, CSS et autres.
+
+Créez un nouveau fichier à l'aide de l'éditeur de code, et nommez-le `index.html`. Ici, le nom du fichier équivaut à `index` et l'extension du fichier équivaut à `.html` et nous indique le type de fichier que c'est. On nomme la page principale (ou la page d'accueil) de son site `index` par convention pour indiquer "Hey! C'est par ici qu'on entre dans le site!".
+
