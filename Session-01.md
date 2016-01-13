@@ -230,6 +230,14 @@ Maintenant, nous pouvons commencer à écrire du CSS dans notre fichier `style.c
 
 La manière dont on écrit en utilisant un langage est appelée la **syntaxe**. Si vous ne respectez pas la syntaxe d'un langage, cela ne fonctionnera tout simplement pas!
 
+Une instruction en CSS s'écrit de la manière suivante:
+
+    sélecteur {
+      propriété: valeur;
+      propriété: valeur;
+      propriété: valeur;
+    }
+
 Commençons par essayer de mettre notre titre de niveau 1 en rouge:
 
     h1 {
@@ -237,3 +245,11 @@ Commençons par essayer de mettre notre titre de niveau 1 en rouge:
     }
 
 De cette manière, on indique à CSS que tout ce qui est contenu dans nos balises `<h1> </h1>` doit être affiché en rouge (_red_, en anglais).
+
+On peut également mettre plusieurs propriétés dans une instruction:
+
+    h1 {
+      color: red;
+      font-size: 36px;
+      text-decoration: underline;
+    }
