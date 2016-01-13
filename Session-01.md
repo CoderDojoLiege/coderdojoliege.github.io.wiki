@@ -45,3 +45,16 @@ Un navigateur est un **logiciel** que vous pouvez installer sur votre ordinateur
 
 Par exemple, vous connaissez sûrement _Mozilla Firefox_, _Google Chrome_, _Internet Explorer_ ou encore _Safari_!
 
+## Préparation de nos fichiers
+
+Dans le cadre des **sessions** CoderDojo Liège, nous travaillons sur des Chromebooks. Ces ordinateurs ne permettent pas de télécharger un éditeur ni d'enregistrer des fichiers sur le disque dur. C'est pourquoi nous travaillons avec:
+
+* Une extension Chrome comme éditeur HTML/CSS ;
+* Le navigateur Chrome pour afficher le résultat ;
+* Google Drive pour enregistrer les fichiers.
+
+**À la maison**, vous pouvez:
+
+* télécharger [Sublime Text](http://www.sublimetext.com/) pour écrire votre code ;
+* utiliser votre navigateur préféré pour visualiser votre site ;
+* enregistrer vos fichiers sur le disque dur de votre ordinateur.
