@@ -67,15 +67,15 @@ Créez maintenant un **nouveau fichier** à l'aide de l'éditeur de code, et nom
 
 # 3. La structure HTML
 
-Pour que votre fichier `index.html` fonctionne correctement, il faut lui indiquer quelques petites choses obligatoires avant de commencer.
+Pour que votre fichier `index.html` fonctionne correctement, il faut lui indiquer quelques petites choses **obligatoires** avant de commencer.
 
 ## Le doctype
 
-La toute première ligne que vous devez écrire au début du fichier est `<!DOCTYPE html>`. Elle sert à indiquer au navigateur qui lira le fichier que c'est du HTML.
+La **toute première ligne** que vous devez écrire au début du fichier est `<!DOCTYPE html>`. Elle sert à indiquer au navigateur qui lira le fichier que c'est du HTML.
 
 ## La balise html
 
-Ensuite, on insère la balise principale de notre fichier, dans laquelle tout le reste du site sera codé. C'est la balise `<html> </html>`.
+Ensuite, on insère la **balise principale** de notre fichier, dans laquelle tout le reste du site sera codé. C'est la balise `<html> </html>`.
 
 Pour récapituler, votre fichier devrait ressembler à ceci:
 
@@ -83,4 +83,27 @@ Pour récapituler, votre fichier devrait ressembler à ceci:
     <html>
 
     </html>
+
+## La balise head
+
+À l'intérieur de la balise `<html> </html>`, la première chose qui doit absolument apparaître est la balise `<head> </head>`. Cette balise contient des indications importantes pour le navigateur, comme par exemple:
+
+* le type d'**encodage** de votre fichier ;
+* le **titre** du site (celui qui apparaît dans l'onglet du navigateur) ;
+* les liens vers les futurs **fichiers CSS**!
+
+Voici à quoi ressemble votre fichier après cette étape:
+
+    <!doctype html>
+    <html>
+      <head>
+        <meta charset="utf-8" />
+        <title>Mon site perso</title>
+        <link rel="stylesheet" href="style.css" />
+      </head>
+    </html>
+
+Beaucoup d'autres informations peuvent être indiquées dans cette partie du fichier. Mais elles sont facultatives et votre site fonctionnera très bien comme ça pour l'instant.
+
+## La balise body
 
