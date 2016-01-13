@@ -15,13 +15,20 @@ C'est pas simple, tout ça! Reprenons en détails...
 
 ### HTML
 
-HTML signifie "HyperText Markup Language". C'est un langage qui sert à **structurer** le contenu des pages web pour que les navigateurs puissent les interprêter et les présenter aux lecteurs. Par exemple, c'est à l'aide du HTML que nous allons indiquer si un morceau de texte est en fait un titre `<h1>`, un paragraphe `<p>`, une liste `<ul>`, un tableau `<table>` (une sorte de grille), un lien `<a>`, etc...
+HTML signifie _HyperText Markup Language_ en anglais. C'est un langage qui sert à **structurer** le contenu des pages web pour que les navigateurs puissent les interprêter et les présenter aux lecteurs. Par exemple, c'est à l'aide du HTML que nous allons indiquer si un morceau de texte est en fait un titre `<h1>`, un paragraphe `<p>`, une liste `<ul>`, un tableau `<table>` (une sorte de grille), un lien `<a>`, etc...
 
 Vous l'avez compris, le langage HTML est composé d'**éléments** qui ont chacun une signification (comme dans l'exemple ci-dessus). Chaque élément contient une balise d'ouverture `<p>` et une balise de fermeture `</p>` entre lesquelles nous allons écrire notre contenu.
 
-Exemple: `<p> Ceci est un paragraphe! </p>` ou encore `<h1> Ceci est un titre de niveau 1! </h1>`
+Exemple: `<p> Ceci est un paragraphe! </p>`
 
 ### CSS
+
+CSS signifie _Cascading Style Sheets_ en anglais. C'est un langage qui sert à **mettre en forme** le contenu qui aura été structuré avec HTML. Pour mieux comprendre l'importance qu'occupe CSS, vous pouvez vous rendre sur votre site préféré, peu importe lequel, et désactiver le CSS*. Vous verrez alors tout ce qui change en terme de présentation... Beurk!
+
+Exemple avec le site de CoderDojo Liège:
+
+![Avec CSS](http://coderdojo-liege.be/wp-content/uploads/2016/01/CoderDojo-Liège-2016-01-13-09-48-56.png)
+![Sans CSS](http://coderdojo-liege.be/wp-content/uploads/2016/01/CoderDojo-Liège-2016-01-13-09-48-45.png)
 
 ### Un serveur
 
