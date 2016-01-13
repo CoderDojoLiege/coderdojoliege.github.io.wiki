@@ -65,3 +65,22 @@ Premièrement, créez un **nouveau dossier**, à votre nom par exemple, qui serv
 
 Créez maintenant un **nouveau fichier** à l'aide de l'éditeur de code, et nommez-le `index.html`. Par convention, on nomme la page principale du site `index` pour indiquer "Hey! C'est par ici qu'on entre dans mon site!".
 
+# 3. La structure HTML
+
+Pour que votre fichier `index.html` fonctionne correctement, il faut lui indiquer quelques petites choses obligatoires avant de commencer.
+
+## Le doctype
+
+La toute première ligne que vous devez écrire au début du fichier est `<!DOCTYPE html>`. Elle sert à indiquer au navigateur qui lira le fichier que c'est du HTML.
+
+## La balise html
+
+Ensuite, on insère la balise principale de notre fichier, dans laquelle tout le reste du site sera codé. C'est la balise `<html> </html>`.
+
+Pour récapituler, votre fichier devrait ressembler à ceci:
+
+    <!DOCTYPE html>
+    <html>
+
+    </html>
+
