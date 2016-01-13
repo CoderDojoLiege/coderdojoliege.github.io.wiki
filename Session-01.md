@@ -191,11 +191,14 @@ Il est évidemment possible d'ajouter des **images** dans votre page web. Et pou
 
 Par contre, cette balise a besoin de plusieurs renseignements pour pouvoir fonctionner correctement. Ces renseignements sont indiqués dans ce qu'on appelle les **attributs** de la balise. Dans ce cas-ci, il s'agit de:
 
-* `src`: pour indiquer où se trouve l'image que l'on veut afficher ;
+* `src`: pour indiquer où se trouve l'image que l'on veut afficher, sous forme d'URL ;
 * `title`: pour indiquer un titre à notre image (lorsque vous passez votre souris dessus, ce titre apparaît dans une petite infobulle) ;
 * `alt`: pour afficher un petit texte à la place de l'image si celle-ci ne s'affiche pas correctement.
 
 En résumé, voici à quoi pourrait ressembler une image en code HTML:
 
-    <img src="http://img0.ndsstatic.com/wallpapers/0539864a91f53aefe5e9f026b8b2ec1a_large.jpeg" alt="Image d'un petit chat" title="Un petit chat"/>
+    <img src="http://static.wamiz.fr/images/news/medium/nourrir-un-chaton-non-sevre.jpg" alt="Image d'un petit chat" title="Un petit chat"/>
 
+Et l'aperçu dans le navigateur:
+
+![chat](http://coderdojo-liege.be/wp-content/uploads/2016/01/Sans-titre.png)
