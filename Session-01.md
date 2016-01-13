@@ -107,7 +107,7 @@ Beaucoup d'autres informations peuvent être indiquées dans cette partie du fic
 
 ## La balise body
 
-Enfin, on y est! C'est dans la balise `<body> </body>` que tout notre contenu visible aux visiteurs sera encodé! Et voilà votre fichier:
+Enfin, on y est! C'est dans la balise `<body> </body>` que tout notre **contenu visible** aux visiteurs sera encodé et structuré! Et voilà votre fichier:
 
     <!doctype html>
     <html>
@@ -118,5 +118,24 @@ Enfin, on y est! C'est dans la balise `<body> </body>` que tout notre contenu vi
       </head>
       <body>
         Ici apparaîtra tout le contenu visible de mon site web!!!
+      </body>
+    </html>
+
+## Les balises de titre
+
+Pour écrire un titre, on utilise la balise `<h>` avec le numéro du **niveau d'importance** du titre. Par exemple, le titre principal de mon site sera entouré de la balise `<h1> </h1>`, pour _titre de niveau 1_. Si je veux rajouter un sous-titre (ou un titre de niveau 2), j'utilise `<h2> </h2>`. Et ainsi de suite, jusqu'à `<h6> </h6>` si besoin ;-)
+
+Votre fichier peut ressembler à:
+
+    <!doctype html>
+    <html>
+      <head>
+        <meta charset="utf-8" />
+        <title>Mon site perso</title>
+        <link rel="stylesheet" href="style.css" />
+      </head>
+      <body>
+        <h1>Mon site perso</h1>
+        <h2>Ma vie, mes passions et des infos sur moi</h2>
       </body>
     </html>
