@@ -200,7 +200,7 @@ Et l'aperçu dans le navigateur (avec le titre de l'image):
 
 ![chat](http://coderdojo-liege.be/wp-content/uploads/2016/01/Sans-titre.png)
 
-Il est aussi possible d'indiquer d'autres informations dans les attributs ce la balise image, comme par exemple `height` et `width` pour préciser une hauteur et une largeur d'affichage.
+Il est aussi possible d'indiquer d'autres informations dans les attributs de la balise image, comme par exemple `height` et `width` pour préciser une hauteur et une largeur d'affichage.
 
 # 4. Le CSS
 
