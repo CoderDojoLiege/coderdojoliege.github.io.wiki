@@ -258,6 +258,8 @@ Regardez maintenant le résultat dans votre navigateur en rafraîchissant votre 
 
 ![css](http://coderdojo-liege.be/wp-content/uploads/2016/01/Mon-site-perso-2016-01-13-15-05-47.png)
 
+## À vous de jouer!
+
 Super! Voici plusieurs propriétés CSS qui sont à votre disposition pour vous exercer sur vos autres balises:
 
 * `color`: change la couleur d'un texte
