@@ -61,7 +61,7 @@ Dans le cadre des **sessions** CoderDojo Liège, nous travaillons sur des Chrome
 
 Vous pouvez maintenant passer à l'action!
 
-Premièrement, créez un nouveau dossier, à votre nom par exemple, qui servira à ranger tous vos fichiers HTML, CSS et autres.
+Premièrement, créez un **nouveau dossier**, à votre nom par exemple, qui servira pour ranger tous vos fichiers HTML, CSS et autres de votre projet.
 
-Créez un nouveau fichier à l'aide de l'éditeur de code, et nommez-le `index.html`. Ici, le nom du fichier équivaut à `index` et l'extension du fichier équivaut à `.html` et nous indique le type de fichier que c'est. On nomme la page principale (ou la page d'accueil) de son site `index` par convention pour indiquer "Hey! C'est par ici qu'on entre dans le site!".
+Créez maintenant un **nouveau fichier** à l'aide de l'éditeur de code, et nommez-le `index.html`. Par convention, on nomme la page principale du site `index` pour indiquer "Hey! C'est par ici qu'on entre dans mon site!".
 
