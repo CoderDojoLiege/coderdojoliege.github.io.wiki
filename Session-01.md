@@ -121,7 +121,7 @@ Enfin, on y est! C'est dans la balise `<body> </body>` que tout notre **contenu 
       </body>
     </html>
 
-## Les balises de titre
+## Les balises de titres
 
 Pour écrire un titre, on utilise la balise `<h>` avec le numéro du **niveau d'importance** du titre. Par exemple, le titre principal de mon site sera entouré de la balise `<h1> </h1>`, pour _titre de niveau 1_. Si je veux rajouter un sous-titre (ou un _titre de niveau 2_), j'utilise `<h2> </h2>`. Et ainsi de suite, jusqu'à `<h6> </h6>` si besoin ;-)
 
@@ -161,3 +161,20 @@ Cette balise est sans doute une des balises les plus utilisées. Elle permet d'�
 Regardons le résultat sur un navigateur pour mieux comprendre le rôle de toutes ces balises...
 
 ![aperçu 1](http://coderdojo-liege.be/wp-content/uploads/2016/01/Mon-site-perso-2016-01-13-11-59-04.png)
+
+Ha oui, on voit clairement la structure, là! C'est un bon début...
+
+## Les balises de listes
+
+Une autre possibilité de structure, ce sont les **listes**. Tout le monde sait ce qu'est une liste! Une liste de courses, une liste de jouets que l'on demande à Saint-Nicolas, une liste de fournitures scolaires à acheter pour l'école, une liste d'ingrédients pour réaliser une recette de cuisine... Toutes ces listes ont la même apparence: ce sont des **énumérations d'une ou plusieurs choses** (souvent, on met un petit tiret devant, pour bien montrer).
+
+Pour créer une liste en HTML, c'est un petit peu spécial puisqu'on a besoin non pas d'une, mais de plusieurs balises qui fonctionnent ensemble! Il s'agit des balises <ul> <ul> qui indique qu'on se trouve dans une liste et des balises <li> </li> qui entoure chaque chose/objet de la liste. Démonstration avec les ingrédients de la pâte à crêpes:
+
+    <ul>
+      <li>300 g de farine</li>
+      <li>3 œufs</li>
+      <li>3 cuillères à soupe de sucre</li>
+      <li>2 cuillères à soupe d'huile</li>
+      <li>50 g de beurre</li>
+      <li>30 cl de lait</li>
+    </ul>
