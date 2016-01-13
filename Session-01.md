@@ -181,7 +181,16 @@ Démonstration avec les ingrédients de la pâte à crêpes:
       <li>30 cl de lait</li>
     </ul>
 
-Voici le résultat visuel d'une telle liste:
+Voici le résultat visuel d'une telle liste si on l'ajoutait à la suite de notre code:
 
 ![liste](http://coderdojo-liege.be/wp-content/uploads/2016/01/Mon-site-perso-2016-01-13-13-39-19.png)
 
+## BONUS: la balise image
+
+Il est évidemment possible d'ajouter des **images** dans votre page web. Et pour ce faire, on utilise la balise `<img />`. Comme vous le voyez, c'est une balise un petit peu **spéciale** elle aussi, car elle n'est pas en deux parties comme les autres (balise ouvrante + balise fermante). En effet, il n'y a pas besoin d'écrire du texte à proprement parler puisque nous voulons afficher une image! Une seule balise (qu'on dira **autofermante**) suffit.
+
+Par contre, cette balise a besoin de plusieurs renseignements pour pouvoir fonctionner correctement. Ces renseignements sont indiqués dans ce qu'on appelle les **attributs** de la balise. Dans ce cas-ci, il s'agit de:
+
+* `src`: pour indiquer où se trouve l'image que l'on veut afficher ;
+* `title`: pour indiquer un titre à notre image (lorsque vous passez votre souris dessus, ce titre apparaît dans une petite infobulle) ;
+* `alt`: pour afficher un petit texte à la place de l'image si celle-ci ne s'affiche pas correctement.
