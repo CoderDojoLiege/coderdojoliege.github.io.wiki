@@ -90,7 +90,8 @@ Pour récapituler, votre fichier devrait ressembler à ceci:
 
 * le type d'**encodage** de votre fichier ;
 * le **titre** du site (celui qui apparaît dans l'onglet du navigateur) ;
-* les liens vers les futurs **fichiers CSS**!
+* les liens vers les futurs **fichiers CSS** ;
+* et bien d'autres choses...
 
 Voici à quoi ressemble votre fichier après cette étape:
 
@@ -99,7 +100,6 @@ Voici à quoi ressemble votre fichier après cette étape:
       <head>
         <meta charset="utf-8" />
         <title>Mon site perso</title>
-        <link rel="stylesheet" href="style.css" />
       </head>
     </html>
 
@@ -114,7 +114,6 @@ Enfin, on y est! C'est dans la balise `<body> </body>` que tout notre **contenu 
       <head>
         <meta charset="utf-8" />
         <title>Mon site perso</title>
-        <link rel="stylesheet" href="style.css" />
       </head>
       <body>
         Ici apparaîtra tout le contenu visible de mon site web!!!
@@ -132,7 +131,6 @@ Votre fichier peut donc ressembler à:
       <head>
         <meta charset="utf-8" />
         <title>Mon site perso</title>
-        <link rel="stylesheet" href="style.css" />
       </head>
       <body>
         <h1>Mon site perso</h1>
@@ -149,7 +147,6 @@ Cette balise est sans doute une des balises les plus utilisées. Elle permet d'�
       <head>
         <meta charset="utf-8" />
         <title>Mon site perso</title>
-        <link rel="stylesheet" href="style.css" />
       </head>
       <body>
         <h1>Mon site perso</h1>
@@ -170,7 +167,7 @@ Une autre possibilité de structure, ce sont les **listes**. Tout le monde sait 
 
 Pour créer une liste en HTML, c'est un petit peu spécial puisqu'on a besoin non pas d'une, mais de **plusieurs balises** qui fonctionnent ensemble! Il s'agit des balises `<ul> <ul>` qui indique qu'on se trouve dans une liste et des balises `<li> </li>` qui entoure chaque chose/objet de la liste. 
 
-Démonstration avec les ingrédients de la pâte à crêpes:
+Démonstration avec les ingrédients de la pâte à crêpes (attention, je n'ai pas ré-écrit tout le code mais juste la nouvelle partie):
 
     <ul>
       <li>300 g de farine</li>
@@ -199,6 +196,44 @@ En résumé, voici à quoi pourrait ressembler une image en code HTML:
 
     <img src="http://static.wamiz.fr/images/news/medium/nourrir-un-chaton-non-sevre.jpg" alt="Image d'un petit chat" title="Un petit chat"/>
 
-Et l'aperçu dans le navigateur:
+Et l'aperçu dans le navigateur (avec le titre de l'image):
 
 ![chat](http://coderdojo-liege.be/wp-content/uploads/2016/01/Sans-titre.png)
+
+Il est aussi possible d'indiquer d'autres informations dans les attributs ce la balise image, comme par exemple `height` et `width` pour préciser une hauteur et une largeur d'affichage.
+
+# 4. Le CSS
+
+Maintenant qu'on a bien avancé dans la partie HTML de notre site, il est temps d'y mettre un petit peu de style pour qu'il soit joli!
+
+Le CSS s'écrit dans un **nouveau fichier** (que vous pouvez créer), qu'on nommera `style.css` et qu'on viendra placer à côté de notre fichier `index.html`.
+
+## Lier le HTML et le CSS
+
+Pour dire à notre navigateur que la page web qu'il est en train d'afficher doit appliquer notre nouvelle feuille de style (ou fichier CSS), il faut ajouter une ligne dans la partie `<head> </head>` de notre fichier `index.html`. La balise <link /> (autofermante elle aussi!) fait le lien avec notre nouveau fichier CSS. Elle a besoin de **trois attributs**:
+
+* `type`: nous sert à dire que c'est un fichier de type CSS que l'on va renseigner ici ;
+* `rel`: nous sert à dire que la relation entre le fichier HTML et le fichier CSS est une feuille de style ;
+* `href`: nous sert à indiquer où se trouve notre fichier `style.css` pour que le navigateur puisse le charger.
+
+Voici, dans notre cas, la nouvelle ligne dans notre code HTML:
+
+    <head>
+      <meta charset="utf-8" />
+      <title>Mon site perso</title>
+      <link type="text/css" rel="stylesheet" href="style.css" />
+    </head>
+
+Maintenant, nous pouvons commencer à écrire du CSS dans notre fichier `style.css` et on verra le résultat dans notre page web.
+
+## La syntaxe du CSS
+
+La manière dont on écrit en utilisant un langage est appelée la **syntaxe**. Si vous ne respectez pas la syntaxe d'un langage, cela ne fonctionnera tout simplement pas!
+
+Commençons par essayer de mettre notre titre de niveau 1 en rouge:
+
+    h1 {
+      color: red;
+    }
+
+De cette manière, on indique à CSS que tout ce qui est contenu dans nos balises `<h1> </h1>` doit être affiché en rouge (_red_, en anglais).
