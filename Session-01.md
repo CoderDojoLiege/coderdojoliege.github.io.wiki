@@ -123,9 +123,9 @@ Enfin, on y est! C'est dans la balise `<body> </body>` que tout notre **contenu 
 
 ## Les balises de titre
 
-Pour écrire un titre, on utilise la balise `<h>` avec le numéro du **niveau d'importance** du titre. Par exemple, le titre principal de mon site sera entouré de la balise `<h1> </h1>`, pour _titre de niveau 1_. Si je veux rajouter un sous-titre (ou un titre de niveau 2), j'utilise `<h2> </h2>`. Et ainsi de suite, jusqu'à `<h6> </h6>` si besoin ;-)
+Pour écrire un titre, on utilise la balise `<h>` avec le numéro du **niveau d'importance** du titre. Par exemple, le titre principal de mon site sera entouré de la balise `<h1> </h1>`, pour _titre de niveau 1_. Si je veux rajouter un sous-titre (ou un _titre de niveau 2_), j'utilise `<h2> </h2>`. Et ainsi de suite, jusqu'à `<h6> </h6>` si besoin ;-)
 
-Votre fichier peut ressembler à:
+Votre fichier peut donc ressembler à:
 
     <!doctype html>
     <html>
@@ -139,3 +139,25 @@ Votre fichier peut ressembler à:
         <h2>Ma vie, mes passions et des infos sur moi</h2>
       </body>
     </html>
+
+## La balise paragraphe
+
+Cette balise est sans doute une des balises les plus utilisées. Elle permet d'écrire un paragraphe à l'aide de `<p> </p>`. Voici donc votre fichier:
+
+    <!doctype html>
+    <html>
+      <head>
+        <meta charset="utf-8" />
+        <title>Mon site perso</title>
+        <link rel="stylesheet" href="style.css" />
+      </head>
+      <body>
+        <h1>Mon site perso</h1>
+        <h2>Ma vie, mes passions et des infos sur moi</h2>
+        <p>Bienvenue sur mon site perso, je vous souhaite une très bonne lecture!</p>
+      </body>
+    </html>
+
+Regardons le résultat sur un navigateur pour mieux comprendre le rôle de toutes ces balises...
+
+![aperçu 1](http://coderdojo-liege.be/wp-content/uploads/2016/01/Mon-site-perso-2016-01-13-11-59-04.png)
