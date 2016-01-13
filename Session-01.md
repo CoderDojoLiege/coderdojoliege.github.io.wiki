@@ -33,6 +33,12 @@ Et le voilà **sans le CSS**:
 
 ![Sans CSS](http://coderdojo-liege.be/wp-content/uploads/2016/01/CoderDojo-Liège-2016-01-13-09-48-45.png)
 
+Ça n'a plus rien à voir, on est d'accord ;-)
+
 ### Un serveur
 
+Un serveur n'est rien d'autre qu'un **ordinateur** comme un autre, connecté à **Internet**, et dont le rôle est de **fournir des données** à celui qui lui en demande. Afin de remplir sa tâche de serveur, cet ordinateur exécute des programmes avec chacun une tache très précise comme par exemple envoyer des pages web à votre navigateur ou encore faire tourner des bases de données.
+
 ### Un navigateur
+
+Un navigateur est un **logiciel** que vous pouvez installer sur votre ordinateur et qui sert à **consulter des sites web** sur Internet. Souvent, les ordinateurs que vous achetez ont déjà un navigateur installé au départ. Par exemple, vous connaissez sûrement _Mozilla Firefox_, _Google Chrome_, _Internet Explorer_ ou encore _Safari_!
