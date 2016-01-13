@@ -260,17 +260,17 @@ Regardez maintenant le résultat dans votre navigateur en rafraîchissant votre 
 
 Super! Voici plusieurs propriétés CSS qui sont à votre disposition pour vous exercer sur vos autres balises:
 
-* `color` change la couleur d'un texte
+* `color`: change la couleur d'un texte
   * exemple de valeurs: `purple`, `red`, `blue`, `green`, `yellow`, `black`, `white`, `rose`...
-* `font-size` change la taille d'un texte
+* `font-size`: change la taille d'un texte
   * exemple de valeurs: `8px`, `12px`, `20px`, `36px`, `48px`...
-* `font-weight` change la graisseur d'un texte
+* `font-weight`: change la graisseur d'un texte
   * exemple de valeurs: `normal`, `bold`, `bolder`, `lighter`...
-* `font-family` change la police d'un texte
+* `font-family`: change la police d'un texte
   * exemple de valeurs: `sans-serif`, `Tahoma`, `Arial`, `Helvetica`...
-* `background-color` change la couleur de l'arrière-plan
+* `background-color`: change la couleur de l'arrière-plan
   * exemple de valeurs: `purple`, `red`, `blue`, `green`, `yellow`, `black`, `white`, `rose`...
-* `text-decoration` ajoute des décorations au texte
+* `text-decoration`: ajoute des décorations au texte
   * exemples de valeurs: `underline`, `overline`, `line-through`...
-* `text-transform` transforme le texte
+* `text-transform`: transforme le texte
   * exemples de valeurs: `uppercase`, `lowercase`, `capitalize`...
