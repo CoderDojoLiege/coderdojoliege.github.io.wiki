@@ -180,3 +180,8 @@ Démonstration avec les ingrédients de la pâte à crêpes:
       <li>50 g de beurre</li>
       <li>30 cl de lait</li>
     </ul>
+
+Voici le résultat visuel d'une telle liste:
+
+![liste](http://coderdojo-liege.be/wp-content/uploads/2016/01/Mon-site-perso-2016-01-13-13-39-19.png)
+
