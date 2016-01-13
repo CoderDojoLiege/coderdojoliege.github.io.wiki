@@ -194,3 +194,8 @@ Par contre, cette balise a besoin de plusieurs renseignements pour pouvoir fonct
 * `src`: pour indiquer où se trouve l'image que l'on veut afficher ;
 * `title`: pour indiquer un titre à notre image (lorsque vous passez votre souris dessus, ce titre apparaît dans une petite infobulle) ;
 * `alt`: pour afficher un petit texte à la place de l'image si celle-ci ne s'affiche pas correctement.
+
+En résumé, voici à quoi pourrait ressembler une image en code HTML:
+
+    <img src="http://img0.ndsstatic.com/wallpapers/0539864a91f53aefe5e9f026b8b2ec1a_large.jpeg" alt="Image d'un petit chat" title="Un petit chat"/>
+
