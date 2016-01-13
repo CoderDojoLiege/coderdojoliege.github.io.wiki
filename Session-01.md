@@ -25,9 +25,12 @@ Exemple: `<p> Ceci est un paragraphe! </p>`
 
 CSS signifie _Cascading Style Sheets_ en anglais. C'est un langage qui sert à **mettre en forme** le contenu qui aura été structuré avec HTML. Pour mieux comprendre l'importance qu'occupe CSS, vous pouvez vous rendre sur votre site préféré, peu importe lequel, et désactiver le CSS*. Vous verrez alors tout ce qui change en terme de présentation... Beurk!
 
-Exemple avec le site de CoderDojo Liège:
+Par exemple, voici à quoi ressemble le site de CoderDojo Liège **avec le CSS** (comme vous le connaissez):
 
 ![Avec CSS](http://coderdojo-liege.be/wp-content/uploads/2016/01/CoderDojo-Liège-2016-01-13-09-48-56.png)
+
+Et le voilà **sans le CSS**:
+
 ![Sans CSS](http://coderdojo-liege.be/wp-content/uploads/2016/01/CoderDojo-Liège-2016-01-13-09-48-45.png)
 
 ### Un serveur
