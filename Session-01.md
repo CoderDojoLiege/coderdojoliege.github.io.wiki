@@ -246,10 +246,14 @@ Commençons par essayer de mettre notre titre de niveau 1 en rouge:
 
 De cette manière, on indique à CSS que tout ce qui est contenu dans nos balises `<h1> </h1>` doit être affiché en rouge (_red_, en anglais).
 
-On peut également mettre plusieurs propriétés dans une instruction:
+On peut également mettre plusieurs propriétés dans une instruction (attention de bien terminer par un `;` à chaque ligne):
 
     h1 {
       color: red;
       font-size: 36px;
       text-decoration: underline;
     }
+
+Regardez maintenant le résultat dans votre navigateur en rafraîchissant votre page web!
+
+![css](http://coderdojo-liege.be/wp-content/uploads/2016/01/Mon-site-perso-2016-01-13-15-05-47.png)
