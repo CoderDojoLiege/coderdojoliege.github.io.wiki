@@ -262,7 +262,7 @@ Super! Voici plusieurs propriétés CSS qui sont à votre disposition pour vous 
 
 * `color` change la couleur d'un texte
 
-** exemple de valeurs: `purple`, `red`, `blue`, `green`, `yellow`, `black`, `white`, `rose`...
+  * exemple de valeurs: `purple`, `red`, `blue`, `green`, `yellow`, `black`, `white`, `rose`...
 
 * `font-size` change la taille d'un texte
 
