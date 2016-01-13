@@ -165,7 +165,7 @@ Ha oui, on voit clairement la structure, là! C'est un bon début...
 
 Une autre possibilité de structure, ce sont les **listes**. Tout le monde sait ce qu'est une liste! Une liste de courses, une liste de jouets que l'on demande à Saint-Nicolas, une liste de fournitures scolaires à acheter pour l'école, une liste d'ingrédients pour réaliser une recette de cuisine... Toutes ces listes ont la même apparence: ce sont des **énumérations d'une ou plusieurs choses** (souvent, on met un petit tiret devant, pour bien montrer).
 
-Pour créer une liste en HTML, c'est un petit peu spécial puisqu'on a besoin non pas d'une, mais de **plusieurs balises** qui fonctionnent ensemble! Il s'agit des balises `<ul> <ul>` qui indique qu'on se trouve dans une liste et des balises `<li> </li>` qui entoure chaque chose/objet de la liste. 
+Pour créer une liste en HTML, c'est un petit peu spécial puisqu'on a besoin non pas d'une, mais de **plusieurs balises** qui fonctionnent ensemble! Il s'agit des balises `<ul> <ul>` qui indiquent qu'on se trouve dans une liste et des balises `<li> </li>` qui entourent chaque chose/objet de la liste. 
 
 Démonstration avec les ingrédients de la pâte à crêpes (attention, je n'ai pas ré-écrit tout le code mais juste la nouvelle partie):
 
