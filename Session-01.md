@@ -107,3 +107,16 @@ Beaucoup d'autres informations peuvent être indiquées dans cette partie du fic
 
 ## La balise body
 
+Enfin, on y est! C'est dans la balise `<body> </body>` que tout notre contenu visible aux visiteurs sera encodé! Et voilà votre fichier:
+
+    <!doctype html>
+    <html>
+      <head>
+        <meta charset="utf-8" />
+        <title>Mon site perso</title>
+        <link rel="stylesheet" href="style.css" />
+      </head>
+      <body>
+        Ici apparaîtra tout le contenu visible de mon site web!!!
+      </body>
+    </html>
