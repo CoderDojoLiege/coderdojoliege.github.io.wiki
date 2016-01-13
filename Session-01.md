@@ -13,12 +13,12 @@ Un site web, c'est un ensemble d'une ou de plusieurs pages `HTML`, mises en form
 
 C'est pas simple, tout ça! Reprenons en détails...
 
-### HTML ?
+### HTML
 
-HTML signifie "HyperText Markup Language". C'est un langage qui sert à **structurer** le contenu des pages web pour que les navigateurs puissent les interprêter et les présenter aux lecteurs.
+HTML signifie "HyperText Markup Language". C'est un langage qui sert à **structurer** le contenu des pages web pour que les navigateurs puissent les interprêter et les présenter aux lecteurs. Par exemple, c'est à l'aide du HTML que nous allons indiquer si un morceau de texte est en fait un titre `<h1>`, un paragraphe `<p>`, une liste `<ul>`, un tableau `<table>` (une sorte de grille), un lien `<a>`, etc...
 
-### CSS ?
+### CSS
 
-### Un serveur ?
+### Un serveur
 
-### Un navigateur ?
+### Un navigateur
