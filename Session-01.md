@@ -17,6 +17,10 @@ C'est pas simple, tout ça! Reprenons en détails...
 
 HTML signifie "HyperText Markup Language". C'est un langage qui sert à **structurer** le contenu des pages web pour que les navigateurs puissent les interprêter et les présenter aux lecteurs. Par exemple, c'est à l'aide du HTML que nous allons indiquer si un morceau de texte est en fait un titre `<h1>`, un paragraphe `<p>`, une liste `<ul>`, un tableau `<table>` (une sorte de grille), un lien `<a>`, etc...
 
+Vous l'avez compris, le langage HTML est composé d'**éléments** qui ont chacun une signification (comme dans l'exemple ci-dessus). Chaque élément contient une balise d'ouverture `<p>` et une balise de fermeture `</p>` entre lesquelles nous allons écrire notre contenu.
+
+Exemple: `<p> Ceci est un paragraphe! </p>`
+
 ### CSS
 
 ### Un serveur
