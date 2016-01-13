@@ -41,4 +41,7 @@ Un serveur n'est rien d'autre qu'un **ordinateur** comme un autre, connecté à 
 
 ### Un navigateur
 
-Un navigateur est un **logiciel** que vous pouvez installer sur votre ordinateur et qui sert à **consulter des sites web** sur Internet. Souvent, les ordinateurs que vous achetez ont déjà un navigateur installé au départ. Par exemple, vous connaissez sûrement _Mozilla Firefox_, _Google Chrome_, _Internet Explorer_ ou encore _Safari_!
+Un navigateur est un **logiciel** que vous pouvez installer sur votre ordinateur et qui sert à **consulter des sites web** sur Internet. C'est le navigateur qui va traduire le HTML et le CSS pour vous afficher les pages bien mises en forme. Souvent, les ordinateurs que vous achetez ont déjà un navigateur installé au départ.
+
+Par exemple, vous connaissez sûrement _Mozilla Firefox_, _Google Chrome_, _Internet Explorer_ ou encore _Safari_!
+
