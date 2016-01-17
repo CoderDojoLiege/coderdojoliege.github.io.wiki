@@ -49,7 +49,7 @@ Par exemple, vous connaissez sûrement _Mozilla Firefox_, _Google Chrome_, _Inte
 
 Dans le cadre des **sessions** CoderDojo Liège, nous travaillons sur des Chromebooks. Ces ordinateurs ne permettent pas de télécharger un éditeur ni d'enregistrer des fichiers sur le disque dur. C'est pourquoi nous travaillons avec:
 
-* une extension Google Chrome comme éditeur HTML/CSS ;
+* une extension Google Chrome comme éditeur HTML/CSS (ici on utilise chrome dev editor);
 * le navigateur Google Chrome pour afficher le résultat ;
 * Google Drive pour enregistrer les fichiers.
 
