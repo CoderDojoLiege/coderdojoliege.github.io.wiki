@@ -10,6 +10,8 @@ Git est un logiciel de **contrôle de version** (on dit aussi _versioning_ en an
 
 Github est une **plateforme sociale collaborative** qui vous permet de **stocker** votre code avec Git. Github vous facilite l'utilisation de Git puisqu'il vous fournit une **interface visuelle** sympathique pour gérer vos projets. En plus, vous pouvez visualiser les travaux d'autres personnes sur Github, les cloner, les forker, proposer une correction, etc... tandis que d'autres utilisateurs peuvent faire de même avec vos travaux! 
 
+![Collaboration](http://3.bp.blogspot.com/-SnWr9oa-G30/UY6tZKwGZPI/AAAAAAAABLc/dyQGoX_i3E8/s800/Github.png)
+
 # Une deuxième et une troisième page
 
 # Créer un menu
